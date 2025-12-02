@@ -1,0 +1,72 @@
+*{
+    padding: 0;
+    
+}
+body{
+    background-color: rgb(248, 244, 244);
+}
+.balance{
+    background-color: rgb(44, 115, 247);
+    padding: 10px;
+    border-radius: 12px;
+    color: white;
+}
+
+.balance span{
+    font-size: 15px;
+    font-weight: 200;
+}
+.balance p{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.trasnfer{
+    /* background-color: rgb(190, 51, 51); */
+    display: flex;
+    justify-content: space-around;
+align-items: center;
+
+}
+.send, .recieve, .add, .cards{
+background-color: rgb(255, 255, 255);
+padding: 15px;
+border: 1px solid rgb(201, 198, 198);
+border-radius: 4px;
+margin-top: 17px;
+}
+
+.activity{
+    background-color: white;
+    padding: 20px;
+    margin-top: 20px;
+    border: 1px solid rgb(233, 228, 228);
+    border-radius: 3px;
+}
+
+.activity p{
+    font-size: 16px;
+    margin: 6%;
+    font-weight: 40px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+button{
+   
+    padding: 10px;
+    width: 90%;
+    background-color: rgb(34, 68, 221);
+    border: none;
+    color: white;
+    margin-left: 9%;
+    cursor: pointer;
+    border-radius: 5px;
+}
+button:hover{
+    transform: translateY(-4px);
+}
+}
+footer {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background: white;
+    height: 100px;
+    padding: 3px;
+    margin-top: 6px;
+}
